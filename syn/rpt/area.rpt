@@ -1,0 +1,81 @@
+ 
+****************************************
+Report : area
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Wed Oct  1 01:39:50 2025
+****************************************
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/IC/Projects/System/std_cells/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+Number of ports:                          764
+Number of nets:                          2867
+Number of cells:                         2122
+Number of combinational cells:           1733
+Number of sequential cells:               351
+Number of macros/black boxes:               0
+Number of buf/inv:                        340
+Number of references:                      15
+
+Combinational area:              12481.257083
+Buf/Inv area:                     1254.362231
+Noncombinational area:            8953.510231
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 21434.767314
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  --------------------
+SYS_TOP                           21434.7673    100.0     18.8272     0.0000  0.0000  SYS_TOP
+u_ALU                              5363.3986     25.0   1068.4436   440.0858  0.0000  ALU
+u_ALU/add_30                        267.1109      1.2    267.1109     0.0000  0.0000  ALU_DW01_add_0
+u_ALU/div_39                       1017.8455      4.7   1017.8455     0.0000  0.0000  ALU_DW_div_uns_0
+u_ALU/mult_36                      2291.0349     10.7   2083.9357     0.0000  0.0000  ALU_DW02_mult_0
+u_ALU/mult_36/FS_1                  207.0992      1.0    207.0992     0.0000  0.0000  ALU_DW01_add_1
+u_ALU/sub_33                        278.8779      1.3    278.8779     0.0000  0.0000  ALU_DW01_sub_0
+u_CLKDIV_MUX                         62.3651      0.3     62.3651     0.0000  0.0000  CLKDIV_MUX
+u_CLK_GATE                           25.8874      0.1      9.4136    16.4738  0.0000  CLK_GATE
+u_DATA_SYNC                         396.5479      1.9     84.7224   311.8255  0.0000  DATA_SYNC
+u_FIFO                             3719.5487     17.4      0.0000     0.0000  0.0000  ASYNC_FIFO_DEPTH8
+u_FIFO/U0_MEM                      2766.4217     12.9   1109.6281  1656.7936  0.0000  FIFO_MEMORY_DEPTH8
+u_FIFO/U1_RD                        268.2876      1.3    161.2079   107.0797  0.0000  FIFO_RD
+u_FIFO/U1_WR                        270.6410      1.3    164.7380   105.9030  0.0000  FIFO_WR
+u_FIFO/U2_WR_SYNC                   207.0992      1.0      0.0000   207.0992  0.0000  DF_SYNC_0
+u_FIFO/U3_RD_SYNC                   207.0992      1.0      0.0000   207.0992  0.0000  DF_SYNC_1
+u_PULSE_GEN                          57.6583      0.3      5.8835    51.7748  0.0000  PULSE_GEN
+u_REF_RST_SYNC                       51.7748      0.2      0.0000    51.7748  0.0000  RST_SYNC_0
+u_RX_CLK_DIV                        741.3210      3.5    402.4314   232.9866  0.0000  CLK_DIV_1
+u_RX_CLK_DIV/add_49                 105.9030      0.5    105.9030     0.0000  0.0000  CLK_DIV_1_DW01_inc_0
+u_RegFile                          5769.3601     26.9   2201.6057  3567.7544  0.0000  RegFile
+u_SYS_CTRL                          979.0144      4.6    638.9481   340.0663  0.0000  SYS_CTRL
+u_TX_CLK_DIV                        748.3812      3.5    409.4916   232.9866  0.0000  CLK_DIV_0
+u_TX_CLK_DIV/add_49                 105.9030      0.5    105.9030     0.0000  0.0000  CLK_DIV_0_DW01_inc_0
+u_UART                             3448.9077     16.1      0.0000     0.0000  0.0000  UART
+u_UART/RX                          2501.6642     11.7      7.0602     0.0000  0.0000  UART_RX
+u_UART/RX/u_FSM                     623.6510      2.9    463.6198   160.0312  0.0000  RX_FSM
+u_UART/RX/u_counter                 548.3422      2.6    304.7653   243.5769  0.0000  edge_bit_counter
+u_UART/RX/u_data_sampling           520.1014      2.4    411.8450   108.2564  0.0000  data_sampling
+u_UART/RX/u_deserializer            607.1772      2.8    309.4721   297.7051  0.0000  deserializer
+u_UART/RX/u_parity_check            130.6137      0.6    104.7263    25.8874  0.0000  parity_check
+u_UART/RX/u_start_check              32.9476      0.2      5.8835    27.0641  0.0000  start_check
+u_UART/RX/u_stop_check               31.7709      0.1      5.8835    25.8874  0.0000  stop_check
+u_UART/TX                           947.2435      4.4     17.6505     0.0000  0.0000  UART_TX
+u_UART/TX/u0                        517.7480      2.4    194.1555   323.5925  0.0000  serializer
+u_UART/TX/u1                        261.2274      1.2    127.0836   134.1438  0.0000  TX_FSM
+u_UART/TX/u2                        124.7302      0.6     98.8428    25.8874  0.0000  parity_calc
+u_UART/TX/u3                         25.8874      0.1     25.8874     0.0000  0.0000  mux_4x1
+u_UART_RST_SYNC                      51.7748      0.2      0.0000    51.7748  0.0000  RST_SYNC_1
+--------------------------------  ----------  -------  ----------  ---------  ------  --------------------
+Total                                                  12481.2571  8953.5102  0.0000
+
+1

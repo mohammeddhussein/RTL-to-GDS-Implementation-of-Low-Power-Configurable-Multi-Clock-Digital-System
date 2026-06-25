@@ -1,0 +1,431 @@
+In mode: Internal_scan...
+  Design has scan chains in this mode
+  Design is scan routed
+  Post-DFT DRC enabled
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  ...checking vector rules...
+  ...checking clock rules...
+  ...checking scan chain rules...
+  ...checking scan compression rules...
+  ...checking X-state rules...
+  ...checking tristate rules...
+  ...extracting scan details...
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 0
+
+-----------------------------------------------------------------
+
+
+Test Design rule checking did not find violations
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  0 out of 343 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *   1 cell is a valid non-scan cell
+         u_CLK_GATE/latch_out_reg
+      * 342 cells are valid scan cells
+         u_ALU/ALU_OUT_reg[1]
+         u_ALU/OUT_VALID_reg
+         u_ALU/ALU_OUT_reg[5]
+         u_ALU/ALU_OUT_reg[6]
+         u_ALU/ALU_OUT_reg[4]
+         u_ALU/ALU_OUT_reg[8]
+         u_ALU/ALU_OUT_reg[7]
+         u_ALU/ALU_OUT_reg[9]
+         u_ALU/ALU_OUT_reg[10]
+         u_ALU/ALU_OUT_reg[11]
+         u_ALU/ALU_OUT_reg[12]
+         u_ALU/ALU_OUT_reg[13]
+         u_ALU/ALU_OUT_reg[3]
+         u_ALU/ALU_OUT_reg[14]
+         u_ALU/ALU_OUT_reg[15]
+         u_ALU/ALU_OUT_reg[2]
+         u_ALU/ALU_OUT_reg[0]
+         u_RegFile/memory_reg[1][0]
+         u_RegFile/memory_reg[0][2]
+         u_RegFile/memory_reg[0][5]
+         u_RegFile/memory_reg[2][5]
+         u_RegFile/memory_reg[2][3]
+         u_RegFile/RdData_reg[0]
+         u_RegFile/RdData_reg[3]
+         u_RegFile/memory_reg[0][7]
+         u_RegFile/memory_reg[3][5]
+         u_RegFile/memory_reg[2][7]
+         u_RegFile/memory_reg[4][4]
+         u_RegFile/memory_reg[4][7]
+         u_RegFile/memory_reg[13][5]
+         u_RegFile/memory_reg[13][1]
+         u_RegFile/memory_reg[13][0]
+         u_RegFile/memory_reg[6][3]
+         u_RegFile/memory_reg[7][7]
+         u_RegFile/memory_reg[7][6]
+         u_RegFile/memory_reg[7][5]
+         u_RegFile/memory_reg[7][4]
+         u_RegFile/memory_reg[7][3]
+         u_RegFile/memory_reg[7][1]
+         u_RegFile/memory_reg[7][2]
+         u_RegFile/memory_reg[7][0]
+         u_RegFile/memory_reg[8][0]
+         u_RegFile/memory_reg[4][1]
+         u_RegFile/memory_reg[5][7]
+         u_RegFile/memory_reg[5][6]
+         u_RegFile/memory_reg[5][5]
+         u_RegFile/memory_reg[5][4]
+         u_RegFile/memory_reg[5][3]
+         u_RegFile/memory_reg[5][2]
+         u_RegFile/memory_reg[5][1]
+         u_RegFile/memory_reg[5][0]
+         u_RegFile/memory_reg[14][7]
+         u_RegFile/memory_reg[12][1]
+         u_RegFile/memory_reg[9][4]
+         u_RegFile/memory_reg[8][2]
+         u_RegFile/memory_reg[4][6]
+         u_RegFile/memory_reg[4][3]
+         u_RegFile/memory_reg[9][6]
+         u_RegFile/memory_reg[9][2]
+         u_RegFile/memory_reg[6][5]
+         u_RegFile/memory_reg[6][2]
+         u_RegFile/memory_reg[8][6]
+         u_RegFile/memory_reg[2][1]
+         u_RegFile/memory_reg[9][3]
+         u_RegFile/memory_reg[3][4]
+         u_RegFile/memory_reg[13][7]
+         u_RegFile/memory_reg[13][3]
+         u_RegFile/memory_reg[13][4]
+         u_RegFile/memory_reg[13][6]
+         u_RegFile/memory_reg[13][2]
+         u_RegFile/RdData_reg[5]
+         u_RegFile/memory_reg[1][1]
+         u_RegFile/memory_reg[1][6]
+         u_RegFile/memory_reg[1][2]
+         u_RegFile/memory_reg[1][5]
+         u_RegFile/memory_reg[12][5]
+         u_RegFile/memory_reg[11][7]
+         u_RegFile/memory_reg[11][5]
+         u_RegFile/memory_reg[11][4]
+         u_RegFile/memory_reg[11][3]
+         u_RegFile/memory_reg[11][6]
+         u_RegFile/memory_reg[11][2]
+         u_RegFile/memory_reg[2][4]
+         u_RegFile/memory_reg[2][2]
+         u_RegFile/memory_reg[8][5]
+         u_RegFile/memory_reg[8][4]
+         u_RegFile/memory_reg[8][3]
+         u_RegFile/memory_reg[3][1]
+         u_RegFile/memory_reg[1][7]
+         u_RegFile/memory_reg[0][4]
+         u_RegFile/memory_reg[0][3]
+         u_RegFile/memory_reg[2][0]
+         u_RegFile/memory_reg[6][7]
+         u_RegFile/memory_reg[15][3]
+         u_RegFile/memory_reg[15][5]
+         u_RegFile/memory_reg[15][4]
+         u_RegFile/memory_reg[15][0]
+         u_RegFile/memory_reg[15][2]
+         u_RegFile/memory_reg[15][7]
+         u_RegFile/memory_reg[14][5]
+         u_RegFile/memory_reg[4][0]
+         u_RegFile/memory_reg[9][1]
+         u_RegFile/memory_reg[4][2]
+         u_RegFile/memory_reg[9][5]
+         u_RegFile/memory_reg[4][5]
+         u_RegFile/memory_reg[6][6]
+         u_RegFile/memory_reg[3][7]
+         u_RegFile/memory_reg[9][7]
+         u_RegFile/memory_reg[3][3]
+         u_RegFile/memory_reg[6][4]
+         u_RegFile/RdData_reg[7]
+         u_RegFile/memory_reg[1][4]
+         u_RegFile/memory_reg[6][1]
+         u_RegFile/memory_reg[10][1]
+         u_RegFile/memory_reg[10][5]
+         u_RegFile/RdData_reg[1]
+         u_RegFile/memory_reg[0][6]
+         u_RegFile/memory_reg[10][3]
+         u_RegFile/memory_reg[10][7]
+         u_RegFile/memory_reg[12][6]
+         u_RegFile/memory_reg[14][2]
+         u_RegFile/memory_reg[8][1]
+         u_RegFile/memory_reg[14][1]
+         u_RegFile/memory_reg[11][1]
+         u_RegFile/memory_reg[3][2]
+         u_RegFile/memory_reg[0][1]
+         u_RegFile/memory_reg[14][4]
+         u_RegFile/memory_reg[12][4]
+         u_RegFile/memory_reg[15][6]
+         u_RegFile/memory_reg[12][2]
+         u_RegFile/memory_reg[2][6]
+         u_RegFile/memory_reg[14][3]
+         u_RegFile/memory_reg[12][3]
+         u_RegFile/memory_reg[15][1]
+         u_RegFile/memory_reg[8][7]
+         u_RegFile/memory_reg[12][7]
+         u_RegFile/memory_reg[12][0]
+         u_RegFile/memory_reg[11][0]
+         u_RegFile/memory_reg[0][0]
+         u_RegFile/memory_reg[6][0]
+         u_RegFile/memory_reg[1][3]
+         u_RegFile/memory_reg[3][0]
+         u_RegFile/memory_reg[14][0]
+         u_RegFile/memory_reg[14][6]
+         u_RegFile/RdData_Valid_reg
+         u_RegFile/memory_reg[9][0]
+         u_RegFile/memory_reg[3][6]
+         u_RegFile/memory_reg[10][4]
+         u_RegFile/memory_reg[10][2]
+         u_RegFile/memory_reg[10][0]
+         u_RegFile/memory_reg[10][6]
+         u_RegFile/RdData_reg[2]
+         u_RegFile/RdData_reg[6]
+         u_RegFile/RdData_reg[4]
+         u_PULSE_GEN/flops_reg[1]
+         u_PULSE_GEN/flops_reg[0]
+         u_DATA_SYNC/flops_reg[1]
+         u_DATA_SYNC/pulse_gen_f_reg
+         u_DATA_SYNC/enable_pulse_reg
+         u_DATA_SYNC/flops_reg[0]
+         u_DATA_SYNC/sync_bus_reg[5]
+         u_DATA_SYNC/sync_bus_reg[4]
+         u_DATA_SYNC/sync_bus_reg[7]
+         u_DATA_SYNC/sync_bus_reg[3]
+         u_DATA_SYNC/sync_bus_reg[1]
+         u_DATA_SYNC/sync_bus_reg[6]
+         u_DATA_SYNC/sync_bus_reg[2]
+         u_DATA_SYNC/sync_bus_reg[0]
+         u_SYS_CTRL/present_state_reg[3]
+         u_SYS_CTRL/ALU_FUN_reg_reg[0]
+         u_SYS_CTRL/ALU_FUN_reg_reg[1]
+         u_SYS_CTRL/addr_reg_reg[1]
+         u_SYS_CTRL/addr_reg_reg[0]
+         u_SYS_CTRL/addr_reg_reg[3]
+         u_SYS_CTRL/present_state_reg[2]
+         u_SYS_CTRL/present_state_reg[0]
+         u_SYS_CTRL/present_state_reg[1]
+         u_SYS_CTRL/ALU_FUN_reg_reg[3]
+         u_SYS_CTRL/ALU_FUN_reg_reg[2]
+         u_SYS_CTRL/addr_reg_reg[2]
+         u_SYS_CTRL/WR_INC_reg
+         u_REF_RST_SYNC/flops_reg[0]
+         u_REF_RST_SYNC/flops_reg[1]
+         u_UART_RST_SYNC/flops_reg[0]
+         u_UART_RST_SYNC/flops_reg[1]
+         u_TX_CLK_DIV/odd_edge_tog_reg
+         u_TX_CLK_DIV/count_reg[5]
+         u_TX_CLK_DIV/div_clk_reg
+         u_TX_CLK_DIV/count_reg[0]
+         u_TX_CLK_DIV/count_reg[4]
+         u_TX_CLK_DIV/count_reg[1]
+         u_TX_CLK_DIV/count_reg[6]
+         u_TX_CLK_DIV/count_reg[3]
+         u_TX_CLK_DIV/count_reg[2]
+         u_RX_CLK_DIV/count_reg[0]
+         u_RX_CLK_DIV/count_reg[6]
+         u_RX_CLK_DIV/odd_edge_tog_reg
+         u_RX_CLK_DIV/count_reg[1]
+         u_RX_CLK_DIV/count_reg[2]
+         u_RX_CLK_DIV/div_clk_reg
+         u_RX_CLK_DIV/count_reg[4]
+         u_RX_CLK_DIV/count_reg[3]
+         u_RX_CLK_DIV/count_reg[5]
+         u_FIFO/U0_MEM/memory_reg[6][1]
+         u_FIFO/U0_MEM/memory_reg[7][2]
+         u_FIFO/U0_MEM/memory_reg[4][5]
+         u_FIFO/U0_MEM/memory_reg[4][2]
+         u_FIFO/U0_MEM/memory_reg[4][7]
+         u_FIFO/U0_MEM/memory_reg[5][1]
+         u_FIFO/U0_MEM/memory_reg[4][0]
+         u_FIFO/U0_MEM/memory_reg[7][4]
+         u_FIFO/U0_MEM/memory_reg[7][7]
+         u_FIFO/U0_MEM/memory_reg[7][6]
+         u_FIFO/U0_MEM/memory_reg[7][3]
+         u_FIFO/U0_MEM/memory_reg[5][7]
+         u_FIFO/U0_MEM/memory_reg[6][6]
+         u_FIFO/U0_MEM/memory_reg[6][2]
+         u_FIFO/U0_MEM/memory_reg[5][5]
+         u_FIFO/U0_MEM/memory_reg[5][4]
+         u_FIFO/U0_MEM/memory_reg[7][5]
+         u_FIFO/U0_MEM/memory_reg[4][6]
+         u_FIFO/U0_MEM/memory_reg[4][3]
+         u_FIFO/U0_MEM/memory_reg[1][7]
+         u_FIFO/U0_MEM/memory_reg[1][6]
+         u_FIFO/U0_MEM/memory_reg[1][5]
+         u_FIFO/U0_MEM/memory_reg[1][4]
+         u_FIFO/U0_MEM/memory_reg[1][3]
+         u_FIFO/U0_MEM/memory_reg[1][2]
+         u_FIFO/U0_MEM/memory_reg[1][1]
+         u_FIFO/U0_MEM/memory_reg[1][0]
+         u_FIFO/U0_MEM/memory_reg[5][2]
+         u_FIFO/U0_MEM/memory_reg[5][0]
+         u_FIFO/U0_MEM/memory_reg[6][5]
+         u_FIFO/U0_MEM/memory_reg[6][4]
+         u_FIFO/U0_MEM/memory_reg[0][7]
+         u_FIFO/U0_MEM/memory_reg[0][6]
+         u_FIFO/U0_MEM/memory_reg[0][5]
+         u_FIFO/U0_MEM/memory_reg[0][4]
+         u_FIFO/U0_MEM/memory_reg[0][3]
+         u_FIFO/U0_MEM/memory_reg[0][2]
+         u_FIFO/U0_MEM/memory_reg[3][7]
+         u_FIFO/U0_MEM/memory_reg[3][6]
+         u_FIFO/U0_MEM/memory_reg[2][0]
+         u_FIFO/U0_MEM/memory_reg[2][7]
+         u_FIFO/U0_MEM/memory_reg[2][6]
+         u_FIFO/U0_MEM/memory_reg[2][2]
+         u_FIFO/U0_MEM/memory_reg[2][1]
+         u_FIFO/U0_MEM/memory_reg[0][1]
+         u_FIFO/U0_MEM/memory_reg[2][3]
+         u_FIFO/U0_MEM/memory_reg[3][5]
+         u_FIFO/U0_MEM/memory_reg[3][3]
+         u_FIFO/U0_MEM/memory_reg[3][1]
+         u_FIFO/U0_MEM/memory_reg[2][5]
+         u_FIFO/U0_MEM/memory_reg[7][0]
+         u_FIFO/U0_MEM/memory_reg[7][1]
+         u_FIFO/U0_MEM/memory_reg[4][4]
+         u_FIFO/U0_MEM/memory_reg[5][6]
+         u_FIFO/U0_MEM/memory_reg[5][3]
+         u_FIFO/U0_MEM/memory_reg[6][0]
+         u_FIFO/U0_MEM/memory_reg[4][1]
+         u_FIFO/U0_MEM/memory_reg[3][4]
+         u_FIFO/U0_MEM/memory_reg[3][2]
+         u_FIFO/U0_MEM/memory_reg[3][0]
+         u_FIFO/U0_MEM/memory_reg[2][4]
+         u_FIFO/U0_MEM/memory_reg[0][0]
+         u_FIFO/U0_MEM/memory_reg[6][3]
+         u_FIFO/U0_MEM/memory_reg[6][7]
+         u_FIFO/U1_WR/W_PTR_BIN_reg[1]
+         u_FIFO/U1_WR/W_PTR_BIN_reg[0]
+         u_FIFO/U1_WR/W_PTR_BIN_reg[3]
+         u_FIFO/U1_WR/W_PTR_BIN_reg[2]
+         u_FIFO/U1_RD/R_PTR_BIN_reg[1]
+         u_FIFO/U1_RD/R_PTR_BIN_reg[0]
+         u_FIFO/U1_RD/R_PTR_BIN_reg[3]
+         u_FIFO/U1_RD/R_PTR_BIN_reg[2]
+         u_FIFO/U2_WR_SYNC/SYNC_PTR_reg[3]
+         u_FIFO/U2_WR_SYNC/SYNC_PTR_reg[2]
+         u_FIFO/U2_WR_SYNC/meta_flop_reg[0]
+         u_FIFO/U2_WR_SYNC/meta_flop_reg[2]
+         u_FIFO/U2_WR_SYNC/meta_flop_reg[1]
+         u_FIFO/U2_WR_SYNC/SYNC_PTR_reg[1]
+         u_FIFO/U2_WR_SYNC/SYNC_PTR_reg[0]
+         u_FIFO/U2_WR_SYNC/meta_flop_reg[3]
+         u_FIFO/U3_RD_SYNC/meta_flop_reg[2]
+         u_FIFO/U3_RD_SYNC/meta_flop_reg[1]
+         u_FIFO/U3_RD_SYNC/meta_flop_reg[3]
+         u_FIFO/U3_RD_SYNC/meta_flop_reg[0]
+         u_FIFO/U3_RD_SYNC/SYNC_PTR_reg[3]
+         u_FIFO/U3_RD_SYNC/SYNC_PTR_reg[2]
+         u_FIFO/U3_RD_SYNC/SYNC_PTR_reg[1]
+         u_FIFO/U3_RD_SYNC/SYNC_PTR_reg[0]
+         u_UART/TX/u0/register_reg[5]
+         u_UART/TX/u0/register_reg[1]
+         u_UART/TX/u0/register_reg[3]
+         u_UART/TX/u0/register_reg[6]
+         u_UART/TX/u0/register_reg[2]
+         u_UART/TX/u0/counter_reg[3]
+         u_UART/TX/u0/counter_reg[1]
+         u_UART/TX/u0/register_reg[4]
+         u_UART/TX/u0/register_reg[7]
+         u_UART/TX/u0/counter_reg[0]
+         u_UART/TX/u0/counter_reg[2]
+         u_UART/TX/u0/register_reg[0]
+         u_UART/TX/u1/present_state_reg[0]
+         u_UART/TX/u1/present_state_reg[1]
+         u_UART/TX/u1/present_state_reg[4]
+         u_UART/TX/u1/present_state_reg[3]
+         u_UART/TX/u1/present_state_reg[2]
+         u_UART/TX/u2/par_bit_reg
+         u_UART/RX/u_deserializer/counter_reg[0]
+         u_UART/RX/u_deserializer/counter_reg[1]
+         u_UART/RX/u_deserializer/P_DATA_reg[0]
+         u_UART/RX/u_deserializer/counter_reg[2]
+         u_UART/RX/u_deserializer/P_DATA_reg[1]
+         u_UART/RX/u_deserializer/P_DATA_reg[7]
+         u_UART/RX/u_deserializer/P_DATA_reg[5]
+         u_UART/RX/u_deserializer/P_DATA_reg[4]
+         u_UART/RX/u_deserializer/P_DATA_reg[6]
+         u_UART/RX/u_deserializer/P_DATA_reg[2]
+         u_UART/RX/u_deserializer/P_DATA_reg[3]
+         u_UART/RX/u_data_sampling/zero_counter_reg[0]
+         u_UART/RX/u_data_sampling/zero_counter_reg[1]
+         u_UART/RX/u_data_sampling/one_counter_reg[1]
+         u_UART/RX/u_data_sampling/one_counter_reg[0]
+         u_UART/RX/u_counter/bit_cnt_reg[2]
+         u_UART/RX/u_counter/bit_cnt_reg[3]
+         u_UART/RX/u_counter/edge_cnt_reg[0]
+         u_UART/RX/u_counter/bit_cnt_reg[1]
+         u_UART/RX/u_counter/bit_cnt_reg[0]
+         u_UART/RX/u_counter/edge_cnt_reg[3]
+         u_UART/RX/u_counter/edge_cnt_reg[2]
+         u_UART/RX/u_counter/edge_cnt_reg[1]
+         u_UART/RX/u_counter/edge_cnt_reg[4]
+         u_UART/RX/u_FSM/present_state_reg[0]
+         u_UART/RX/u_FSM/data_valid_reg
+         u_UART/RX/u_FSM/present_state_reg[3]
+         u_UART/RX/u_FSM/present_state_reg[4]
+         u_UART/RX/u_FSM/present_state_reg[1]
+         u_UART/RX/u_FSM/present_state_reg[2]
+         u_UART/RX/u_start_check/strt_glitch_reg
+         u_UART/RX/u_stop_check/stp_err_reg
+         u_UART/RX/u_parity_check/par_err_reg
+
+....Inferring feed-through connections....
+Information: Test design rule checking completed. (TEST-123)
+  Running test coverage estimation...
+ 26408 faults were added to fault list.
+ 0           12989   9683         3/0/0    61.99%      0.02
+ 0            2297   7369        16/0/0    71.01%      0.02
+ 0             970   6350        49/0/0    74.94%      0.03
+ 0             487   5822        82/0/0    76.97%      0.04
+ 0             298   5451       144/0/0    78.37%      0.05
+ 0             281   5116       188/0/2    79.64%      0.05
+ 0             277   4806       217/0/2    80.84%      0.05
+ 0             174   4600       242/0/2    81.63%      0.06
+ 0             192   4277       335/0/2    82.81%      0.06
+ 0             245   3956       395/0/2    84.04%      0.07
+ 0             177   3677       481/0/2    85.09%      0.07
+ 0              96   3351       671/0/2    86.27%      0.07
+ 0              95   2911       945/0/2    87.88%      0.09
+ 0             110   2270      1379/0/2    90.29%      0.11
+ 0              75   2105      1454/0/2    90.95%      0.11
+ 0             101   1663      1707/0/2    92.70%      0.12
+ 0              71   1553      1738/0/2    93.16%      0.13
+ 0              95   1419      1771/0/2    93.72%      0.13
+ 0              62    390      2548/0/3    98.04%      0.15
+ 0              81    238      2606/0/4    98.72%      0.15
+ 0              54     42      2720/0/5    99.59%      0.15
+ 0               9      6      2741/0/5    99.75%      0.16
+ 
+            Pattern Summary Report
+ -----------------------------------------------
+ #internal patterns                           0
+ -----------------------------------------------
+ 
+
+     Uncollapsed Stuck Fault Summary Report
+ -----------------------------------------------
+ fault class                     code   #faults
+ ------------------------------  ----  ---------
+ Detected                         DT      22118
+ Possibly detected                PT          0
+ Undetectable                     UD       4235
+ ATPG untestable                  AU         49
+ Not detected                     ND          6
+ -----------------------------------------------
+ total faults                             26408
+ test coverage                            99.75%
+ -----------------------------------------------
+  Information: The test coverage above may be inferior
+               than the real test coverage with customized
+               protocol and test simulation library.
+1

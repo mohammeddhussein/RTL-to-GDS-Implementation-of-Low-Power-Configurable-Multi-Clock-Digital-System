@@ -1,0 +1,440 @@
+# //  Questa Sim-64
+# //  Version 2024.1 win64 Feb  1 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:49:15 on Mar 13,2026
+# vlog -reportprogress 300 SYS_TOP_TB.sv 
+# -- Compiling module SYS_TOP_TB
+# 
+# Top level modules:
+# 	SYS_TOP_TB
+# End time: 15:49:15 on Mar 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.SYS_TOP_TB 
+# Start time: 15:49:15 on Mar 13,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.SYS_TOP_TB(fast)
+# Loading work.SYS_TOP(fast)
+# Loading work.ALU(fast)
+# Loading work.CLK_GATE(fast)
+# Loading work.ASYNC_FIFO(fast)
+# Loading work.FIFO_MEMORY(fast)
+# Loading work.FIFO_WR(fast)
+# Loading work.FIFO_RD(fast)
+# Loading work.DF_SYNC(fast)
+# Loading work.DF_SYNC(fast__1)
+# Loading work.RegFile(fast)
+# Loading work.PULSE_GEN(fast)
+# Loading work.UART(fast)
+# Loading work.UART_TX(fast)
+# Loading work.serializer(fast)
+# Loading work.TX_FSM(fast)
+# Loading work.parity_calc(fast)
+# Loading work.mux_4x1(fast)
+# Loading work.UART_RX(fast)
+# Loading work.deserializer(fast)
+# Loading work.data_sampling(fast)
+# Loading work.edge_bit_counter(fast)
+# Loading work.RX_FSM(fast)
+# Loading work.start_check(fast)
+# Loading work.stop_check(fast)
+# Loading work.parity_check(fast)
+# Loading work.DATA_SYNC(fast)
+# Loading work.SYS_CTRL(fast)
+# Loading work.RST_SYNC(fast)
+# Loading work.CLK_DIV(fast)
+# Loading work.CLKDIV_MUX(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: fahim  Hostname: SE7S  ProcessID: 12068
+#           Attempting to use alternate WLF file "./wlftexbnt3".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftexbnt3
+# TEST CASE 1: WRITE
+# Frame 0 has been received with data value = 0xaa at time = 104167000 ns
+# Frame 1 has been received with data value = 0x04 at time = 208334000 ns
+# Frame 2 has been received with data value = 0xaa at time = 312501000 ns
+# TEST CASE 2: READ
+# Frame 0 has been received with data value = 0xbb at time = 416668000 ns
+# Frame 1 has been received with data value = 0x04 at time = 520835000 ns
+# time: 520835000 ns
+# UART frame 1 has been transmitted with frame value = [1][0][10101010][0]
+# TEST CASE 3: ALU_OP
+# Frame 0 has been received with data value = 0xcc at time = 725371000 ns
+# Frame 1 has been received with data value = 0xff at time = 829538000 ns
+# Frame 2 has been received with data value = 0xee at time = 933704000 ns
+# Frame 3 has been received with data value = 0x02 at time = 1037871000 ns
+# UART frame 2 has been transmitted with frame value = [1][0][00010010][0]
+# UART frame 3 has been transmitted with frame value = [1][0][11101101][0]
+# TEST CASE 4: ALU_NO_OP
+# Frame 0 has been received with data value = 0xdd at time = 1445858000 ns
+# Frame 1 has been received with data value = 0x0b at time = 1550025000 ns
+# UART frame 4 has been transmitted with frame value = [1][1][00000010][0]
+# UART frame 5 has been transmitted with frame value = [1][0][00000000][0]
+# ** Note: $stop    : SYS_TOP_TB.sv(141)
+#    Time: 1858358824 ps  Iteration: 0  Instance: /SYS_TOP_TB
+# Break in Module SYS_TOP_TB at SYS_TOP_TB.sv line 141
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:50:14 on Mar 13,2026
+# vlog -reportprogress 300 SYS_TOP_TB.sv 
+# -- Compiling module SYS_TOP_TB
+# 
+# Top level modules:
+# 	SYS_TOP_TB
+# End time: 15:50:14 on Mar 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 15:50:14 on Mar 13,2026, Elapsed time: 0:00:59
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.SYS_TOP_TB 
+# Start time: 15:50:14 on Mar 13,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.SYS_TOP_TB(fast)
+# Loading work.SYS_TOP(fast)
+# Loading work.ALU(fast)
+# Loading work.CLK_GATE(fast)
+# Loading work.ASYNC_FIFO(fast)
+# Loading work.FIFO_MEMORY(fast)
+# Loading work.FIFO_WR(fast)
+# Loading work.FIFO_RD(fast)
+# Loading work.DF_SYNC(fast)
+# Loading work.DF_SYNC(fast__1)
+# Loading work.RegFile(fast)
+# Loading work.PULSE_GEN(fast)
+# Loading work.UART(fast)
+# Loading work.UART_TX(fast)
+# Loading work.serializer(fast)
+# Loading work.TX_FSM(fast)
+# Loading work.parity_calc(fast)
+# Loading work.mux_4x1(fast)
+# Loading work.UART_RX(fast)
+# Loading work.deserializer(fast)
+# Loading work.data_sampling(fast)
+# Loading work.edge_bit_counter(fast)
+# Loading work.RX_FSM(fast)
+# Loading work.start_check(fast)
+# Loading work.stop_check(fast)
+# Loading work.parity_check(fast)
+# Loading work.DATA_SYNC(fast)
+# Loading work.SYS_CTRL(fast)
+# Loading work.RST_SYNC(fast)
+# Loading work.CLK_DIV(fast)
+# Loading work.CLKDIV_MUX(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: fahim  Hostname: SE7S  ProcessID: 12068
+#           Attempting to use alternate WLF file "./wlft3t5e1f".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft3t5e1f
+# TEST CASE 1: WRITE
+# Frame 0 has been received with data value = 0xaa at time = 104167000 ns
+# Frame 1 has been received with data value = 0x04 at time = 208334000 ns
+# Frame 2 has been received with data value = 0xaa at time = 312501000 ns
+# TEST CASE 2: READ
+# Frame 0 has been received with data value = 0xbb at time = 416668000 ns
+# Frame 1 has been received with data value = 0x04 at time = 520835000 ns
+# time: 520835000 ns
+# UART frame 1 has been transmitted with frame value = [1][0][10101010][0]
+# TEST CASE 3: ALU_OP
+# Frame 0 has been received with data value = 0xcc at time = 725371000 ns
+# Frame 1 has been received with data value = 0xff at time = 829538000 ns
+# Frame 2 has been received with data value = 0xee at time = 933704000 ns
+# Frame 3 has been received with data value = 0x02 at time = 1037871000 ns
+# UART frame 2 has been transmitted with frame value = [1][0][00010010][0]
+# UART frame 3 has been transmitted with frame value = [1][0][11101101][0]
+# TEST CASE 4: ALU_NO_OP
+# Frame 0 has been received with data value = 0xdd at time = 1445858000 ns
+# Frame 1 has been received with data value = 0x0b at time = 1550025000 ns
+# UART frame 4 has been transmitted with frame value = [1][1][00000010][0]
+# UART frame 5 has been transmitted with frame value = [1][0][00000000][0]
+# ** Note: $stop    : SYS_TOP_TB.sv(141)
+#    Time: 1858358824 ps  Iteration: 0  Instance: /SYS_TOP_TB
+# Break in Module SYS_TOP_TB at SYS_TOP_TB.sv line 141
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:50:42 on Mar 13,2026
+# vlog -reportprogress 300 SYS_TOP_TB.sv 
+# -- Compiling module SYS_TOP_TB
+# 
+# Top level modules:
+# 	SYS_TOP_TB
+# End time: 15:50:42 on Mar 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 15:50:43 on Mar 13,2026, Elapsed time: 0:00:29
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.SYS_TOP_TB 
+# Start time: 15:50:43 on Mar 13,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vopt-143) Recognized 1 FSM in module "SYS_CTRL(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "RX_FSM(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "TX_FSM(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.SYS_TOP_TB(fast)
+# Loading work.SYS_TOP(fast)
+# Loading work.ALU(fast)
+# Loading work.CLK_GATE(fast)
+# Loading work.ASYNC_FIFO(fast)
+# Loading work.FIFO_MEMORY(fast)
+# Loading work.FIFO_WR(fast)
+# Loading work.FIFO_RD(fast)
+# Loading work.DF_SYNC(fast)
+# Loading work.DF_SYNC(fast__1)
+# Loading work.RegFile(fast)
+# Loading work.PULSE_GEN(fast)
+# Loading work.UART(fast)
+# Loading work.UART_TX(fast)
+# Loading work.serializer(fast)
+# Loading work.TX_FSM(fast)
+# Loading work.parity_calc(fast)
+# Loading work.mux_4x1(fast)
+# Loading work.UART_RX(fast)
+# Loading work.deserializer(fast)
+# Loading work.data_sampling(fast)
+# Loading work.edge_bit_counter(fast)
+# Loading work.RX_FSM(fast)
+# Loading work.start_check(fast)
+# Loading work.stop_check(fast)
+# Loading work.parity_check(fast)
+# Loading work.DATA_SYNC(fast)
+# Loading work.SYS_CTRL(fast)
+# Loading work.RST_SYNC(fast)
+# Loading work.CLK_DIV(fast)
+# Loading work.CLKDIV_MUX(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: fahim  Hostname: SE7S  ProcessID: 12068
+#           Attempting to use alternate WLF file "./wlftmzxmyn".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftmzxmyn
+# TEST CASE 1: WRITE
+# Frame 0 has been received with data value = 0xaa at time = 104167000 ns
+# Frame 1 has been received with data value = 0x04 at time = 208334000 ns
+# Frame 2 has been received with data value = 0xaa at time = 312501000 ns
+# TEST CASE 2: READ
+# Frame 0 has been received with data value = 0xbb at time = 416668000 ns
+# Frame 1 has been received with data value = 0x04 at time = 520835000 ns
+# time: 520835000 ns
+# UART frame 1 has been transmitted with frame value = [1][0][10101010][0]
+# TEST CASE 3: ALU_OP
+# Frame 0 has been received with data value = 0xcc at time = 725371000 ns
+# Frame 1 has been received with data value = 0xff at time = 829538000 ns
+# Frame 2 has been received with data value = 0xee at time = 933704000 ns
+# Frame 3 has been received with data value = 0x02 at time = 1037871000 ns
+# UART frame 2 has been transmitted with frame value = [1][0][00010010][0]
+# UART frame 3 has been transmitted with frame value = [1][0][11101101][0]
+# TEST CASE 4: ALU_NO_OP
+# Frame 0 has been received with data value = 0xdd at time = 1445858000 ns
+# Frame 1 has been received with data value = 0x0b at time = 1550025000 ns
+# UART frame 4 has been transmitted with frame value = [1][1][00000010][0]
+# UART frame 5 has been transmitted with frame value = [1][0][00000000][0]
+# Frame 0 has been received with data value = 0xaa at time = 1862526000 ns
+# Frame 1 has been received with data value = 0x06 at time = 1966693000 ns
+# Frame 2 has been received with data value = 0xff at time = 2070860000 ns
+# ** Note: $stop    : SYS_TOP_TB.sv(141)
+#    Time: 2170859912 ps  Iteration: 0  Instance: /SYS_TOP_TB
+# Break in Module SYS_TOP_TB at SYS_TOP_TB.sv line 141
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:55:17 on Mar 13,2026
+# vlog -reportprogress 300 SYS_TOP_TB.sv 
+# -- Compiling module SYS_TOP_TB
+# 
+# Top level modules:
+# 	SYS_TOP_TB
+# End time: 15:55:17 on Mar 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 15:55:18 on Mar 13,2026, Elapsed time: 0:04:35
+# Errors: 0, Warnings: 4
+# vsim -voptargs="+acc" work.SYS_TOP_TB 
+# Start time: 15:55:18 on Mar 13,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vopt-143) Recognized 1 FSM in module "SYS_CTRL(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "RX_FSM(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "TX_FSM(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.SYS_TOP_TB(fast)
+# Loading work.SYS_TOP(fast)
+# Loading work.ALU(fast)
+# Loading work.CLK_GATE(fast)
+# Loading work.ASYNC_FIFO(fast)
+# Loading work.FIFO_MEMORY(fast)
+# Loading work.FIFO_WR(fast)
+# Loading work.FIFO_RD(fast)
+# Loading work.DF_SYNC(fast)
+# Loading work.DF_SYNC(fast__1)
+# Loading work.RegFile(fast)
+# Loading work.PULSE_GEN(fast)
+# Loading work.UART(fast)
+# Loading work.UART_TX(fast)
+# Loading work.serializer(fast)
+# Loading work.TX_FSM(fast)
+# Loading work.parity_calc(fast)
+# Loading work.mux_4x1(fast)
+# Loading work.UART_RX(fast)
+# Loading work.deserializer(fast)
+# Loading work.data_sampling(fast)
+# Loading work.edge_bit_counter(fast)
+# Loading work.RX_FSM(fast)
+# Loading work.start_check(fast)
+# Loading work.stop_check(fast)
+# Loading work.parity_check(fast)
+# Loading work.DATA_SYNC(fast)
+# Loading work.SYS_CTRL(fast)
+# Loading work.RST_SYNC(fast)
+# Loading work.CLK_DIV(fast)
+# Loading work.CLKDIV_MUX(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: fahim  Hostname: SE7S  ProcessID: 12068
+#           Attempting to use alternate WLF file "./wlftw3ez53".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftw3ez53
+# TEST CASE 1: WRITE
+# Frame 0 has been received with data value = 0xaa at time = 104167000 ns
+# Frame 1 has been received with data value = 0x04 at time = 208334000 ns
+# Frame 2 has been received with data value = 0xaa at time = 312501000 ns
+# TEST CASE 2: READ
+# Frame 0 has been received with data value = 0xbb at time = 416668000 ns
+# Frame 1 has been received with data value = 0x04 at time = 520835000 ns
+# time: 520835000 ns
+# UART frame 1 has been transmitted with frame value = [1][0][10101010][0]
+# TEST CASE 3: ALU_OP
+# Frame 0 has been received with data value = 0xcc at time = 725371000 ns
+# Frame 1 has been received with data value = 0xff at time = 829538000 ns
+# Frame 2 has been received with data value = 0xee at time = 933704000 ns
+# Frame 3 has been received with data value = 0x02 at time = 1037871000 ns
+# UART frame 2 has been transmitted with frame value = [1][0][00010010][0]
+# UART frame 3 has been transmitted with frame value = [1][0][11101101][0]
+# TEST CASE 4: ALU_NO_OP
+# Frame 0 has been received with data value = 0xdd at time = 1445858000 ns
+# Frame 1 has been received with data value = 0x0b at time = 1550025000 ns
+# UART frame 4 has been transmitted with frame value = [1][1][00000010][0]
+# UART frame 5 has been transmitted with frame value = [1][0][00000000][0]
+# Frame 0 has been received with data value = 0xaa at time = 1862526000 ns
+# Frame 1 has been received with data value = 0x06 at time = 1966693000 ns
+# Frame 2 has been received with data value = 0xff at time = 2070860000 ns
+# ** Note: $stop    : SYS_TOP_TB.sv(143)
+#    Time: 2170859912 ps  Iteration: 0  Instance: /SYS_TOP_TB
+# Break in Module SYS_TOP_TB at SYS_TOP_TB.sv line 143
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:56:12 on Mar 13,2026
+# vlog -reportprogress 300 SYS_TOP_TB.sv 
+# -- Compiling module SYS_TOP_TB
+# 
+# Top level modules:
+# 	SYS_TOP_TB
+# End time: 15:56:12 on Mar 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 15:56:13 on Mar 13,2026, Elapsed time: 0:00:55
+# Errors: 0, Warnings: 4
+# vsim -voptargs="+acc" work.SYS_TOP_TB 
+# Start time: 15:56:13 on Mar 13,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vopt-143) Recognized 1 FSM in module "SYS_CTRL(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "RX_FSM(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "TX_FSM(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.SYS_TOP_TB(fast)
+# Loading work.SYS_TOP(fast)
+# Loading work.ALU(fast)
+# Loading work.CLK_GATE(fast)
+# Loading work.ASYNC_FIFO(fast)
+# Loading work.FIFO_MEMORY(fast)
+# Loading work.FIFO_WR(fast)
+# Loading work.FIFO_RD(fast)
+# Loading work.DF_SYNC(fast)
+# Loading work.DF_SYNC(fast__1)
+# Loading work.RegFile(fast)
+# Loading work.PULSE_GEN(fast)
+# Loading work.UART(fast)
+# Loading work.UART_TX(fast)
+# Loading work.serializer(fast)
+# Loading work.TX_FSM(fast)
+# Loading work.parity_calc(fast)
+# Loading work.mux_4x1(fast)
+# Loading work.UART_RX(fast)
+# Loading work.deserializer(fast)
+# Loading work.data_sampling(fast)
+# Loading work.edge_bit_counter(fast)
+# Loading work.RX_FSM(fast)
+# Loading work.start_check(fast)
+# Loading work.stop_check(fast)
+# Loading work.parity_check(fast)
+# Loading work.DATA_SYNC(fast)
+# Loading work.SYS_CTRL(fast)
+# Loading work.RST_SYNC(fast)
+# Loading work.CLK_DIV(fast)
+# Loading work.CLKDIV_MUX(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: fahim  Hostname: SE7S  ProcessID: 12068
+#           Attempting to use alternate WLF file "./wlft3k8dnx".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft3k8dnx
+# TEST CASE 1: WRITE
+# Frame 1 has been received with data value = 0xaa at time = 104167000 ns
+# Frame 2 has been received with data value = 0x04 at time = 208334000 ns
+# Frame 3 has been received with data value = 0xaa at time = 312501000 ns
+# TEST CASE 2: READ
+# Frame 1 has been received with data value = 0xbb at time = 416668000 ns
+# Frame 2 has been received with data value = 0x04 at time = 520835000 ns
+# time: 520835000 ns
+# UART frame 1 has been transmitted with frame value = [1][0][10101010][0]
+# TEST CASE 3: ALU_OP
+# Frame 1 has been received with data value = 0xcc at time = 725371000 ns
+# Frame 2 has been received with data value = 0xff at time = 829538000 ns
+# Frame 3 has been received with data value = 0xee at time = 933704000 ns
+# Frame 4 has been received with data value = 0x02 at time = 1037871000 ns
+# UART frame 2 has been transmitted with frame value = [1][0][00010010][0]
+# UART frame 3 has been transmitted with frame value = [1][0][11101101][0]
+# TEST CASE 4: ALU_NO_OP
+# Frame 1 has been received with data value = 0xdd at time = 1445858000 ns
+# Frame 2 has been received with data value = 0x0b at time = 1550025000 ns
+# UART frame 4 has been transmitted with frame value = [1][1][00000010][0]
+# UART frame 5 has been transmitted with frame value = [1][0][00000000][0]
+# Frame 1 has been received with data value = 0xaa at time = 1862526000 ns
+# Frame 2 has been received with data value = 0x06 at time = 1966693000 ns
+# Frame 3 has been received with data value = 0xff at time = 2070860000 ns
+# ** Note: $stop    : SYS_TOP_TB.sv(143)
+#    Time: 2170859912 ps  Iteration: 0  Instance: /SYS_TOP_TB
+# Break in Module SYS_TOP_TB at SYS_TOP_TB.sv line 143
+# End time: 15:56:36 on Mar 13,2026, Elapsed time: 0:00:23
+# Errors: 0, Warnings: 4
